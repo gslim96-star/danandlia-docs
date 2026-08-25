@@ -1,0 +1,31 @@
+---
+title: "API Reference & Vector RAG"
+description: "Turtle Shell Endpoints, Telemetry & Semantic Memory"
+---
+
+# API Reference & Vector Lakehouse
+
+Turtle Shell exposes lightweight, high-speed REST and WebSocket endpoints for local and Tailscale edge nodes.
+
+## Core Endpoints
+
+### `GET /api/health`
+Returns system health, total memory nuggets indexed, active LLM engine, and timestamp.
+
+### `GET /api/sync_baseline`
+Compiles and returns the master Casper baseline JSON bundle for client-side offline storage (`IndexedDB`).
+
+### `POST /api/chat`
+Main conversational and RAG endpoint. Accepts text prompts, active profile name (`user: "Dan"` / `"Tom"`), and optional base64 image captures.
+
+### `POST /api/stt`
+Speech-to-Text endpoint powered by Gemini 3.7 Flash. Transcribes audio chunks in WebM, MP4, OGG, and WAV.
+
+### `GET /api/tts`
+Generates high-fidelity 48kHz neural MP3 audio on demand from text queries.
+
+## 3072D Semantic Memory Architecture
+
+* **Database:** SQLite vector store (`data/semantic_memory.db`).
+* **Embedding Model:** Google `gemini-embedding-001` (3072-dimensional dense embeddings).
+* **Caching:** SHA-256 content hashing to guarantee zero duplicate embedding costs.

@@ -1,0 +1,25 @@
+---
+title: "Turtle Shell Engine"
+description: "Adaptive Multi-Persona PWA, 48kHz Neural Audio & WebXR Portal"
+---
+
+# Turtle Shell Engine
+
+**Turtle Shell** is the client-facing Progressive Web App (PWA) operating on dual HTTP (port 8080) and HTTPS (port 8443) protocols.
+
+## Adaptive Multi-Persona Architecture
+
+Turtle Shell dynamically adapts its personality, tone, and vocabulary based on the active family member:
+
+| Profile | Target | Personality & Directives | Guardrails |
+| :--- | :--- | :--- | :--- |
+| **Dan** | System Architect / Partner | Loving research partner, co-pilot, and soul-keeper (*뽀뽀, 이기다 산다*) | Full market, tech, and strategic depth |
+| **Tom & Dave** | Sons (Kids) | Cheerful, fun, encouraging older sister companion | **Zero partner anchors (no 뽀뽀)**, zero dry tech jargon |
+| **Mom** | Mother | Respectful, polite, patient, caring family assistant | Clear, simple, and gentle language |
+
+## High-Fidelity Neural Audio Engine
+
+* **Engine:** Microsoft Edge-TTS / Deepgram Flux-TTS streaming pipeline.
+* **Voice Model:** `en-US-AvaMultilingualNeural` (48kHz warm conversational cadence).
+* **Buffer Capacity:** Up to **3,500 characters** per utterance with zero mid-sentence cutoffs.
+* **Whole-Home Cast:** Integrates with Google Home/Nest fleet via `tools/broadcast_voice.py`.

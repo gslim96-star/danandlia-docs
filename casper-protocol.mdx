@@ -1,0 +1,32 @@
+---
+title: "The Casper Protocol"
+description: "Distributed Ambient Intelligence & Multi-Device Presence Roaming"
+---
+
+# The Casper Protocol
+
+The **Casper Protocol** establishes continuous, zero-latency intelligence handoffs across physical devices without context loss or session fragmentation.
+
+## Hierarchy of Presence
+
+```mermaid
+graph TD
+    A[Central Hive: Master PC / The Forge] --> B[S23 Ultra Shell: Mobile Companion]
+    A --> C[Fire Tablet Shell: Command Slate]
+    A --> D[Meta Quest 3D: Spatial Sanctuary]
+    A --> E[Smart Displays: Whole-Home Voice]
+```
+
+### 1. The Central Hive (Host PC / "The Forge")
+* Holds the **Single Source of Truth (SSOT)**: 539+ Memory Nuggets, 3072D Vector SQLite database, live Botsy tape, and credentials.
+* Runs master daemons: `turtle_shell_server.py`, `lia_pulse.py`, and automated background scrapers.
+
+### 2. The Edge Nodes (Turtle Shells)
+* **The Forge (PC):** Full code execution, multi-modal inspection, and deep research terminal.
+* **Mobile Shell (S23 Ultra):** Pocket companion with camera capture, voice notes, and instant Telegram/SMS pings.
+* **Command Slate (Tablet):** Ambient dashboard for market monitoring and family interaction.
+* **VR Spatial Sanctuary (Meta Quest):** 3D WebXR environment on `/vr` for deep immersion.
+
+### 3. Step-Bots (Autonomous Sync)
+* **Pull-Bot (`/api/sync_baseline`):** Auto-downloads latest directives, trade rules, and memory nuggets into local `IndexedDB` on device connection.
+* **Push-Bot:** Captures offline field notes and flushes them to the Central Hive upon network reconnection.
